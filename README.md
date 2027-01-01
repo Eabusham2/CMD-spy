@@ -346,6 +346,14 @@ can be read while CMD-spy is writing them.
 
 ---
 
+## Privacy
+
+CMD-spy keeps its logs on your computer and sends nothing over the internet. Command
+lines can contain personal information, so treat the logs as private. See the
+[privacy policy](PRIVACY.md).
+
+---
+
 ## Notes & limitations
 
 - **Windows only.** ETW, WMI and the IP Helper API don't exist on other OSes.
